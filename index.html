@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover AURORA, a skincare brand dedicated to natural beauty and healthy skin.">
+
+    <title>AURORA | Skincare & Beauty</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">AURORA<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+
+            <a href="#products" class="nav-btn">Shop Now</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tagline">NATURE MEETS BEAUTY</p>
+
+            <h1>Reveal Your <br><span>Natural Glow.</span></h1>
+
+            <p class="hero-description">
+                Discover the beauty of healthy skin with our thoughtfully
+                crafted skincare essentials, inspired by nature.
+            </p>
+
+            <a href="#products" class="primary-btn">Explore Collection →</a>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>100%</h3>
+                    <p>Skin Loving</p>
+                </div>
+
+                <div>
+                    <h3>Natural</h3>
+                    <p>Inspired Care</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=1000" alt="Premium skincare products">
+        </div>
+
+    </section>
+
+
+    <!-- Products Section -->
+    <section class="products section-padding" id="products">
+
+        <div class="section-heading">
+            <p class="tagline">OUR COLLECTION</p>
+            <h2>Skincare Made <span>Simple.</span></h2>
+            <p>Everyday essentials for naturally beautiful skin.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700" alt="Facial cleanser">
+                <h3>Gentle Face Cleanser</h3>
+                <p>Refresh and cleanse your skin.</p>
+                <h4>₹499</h4>
+                <button class="product-btn">Add to Bag</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700" alt="Skincare serum">
+                <h3>Glow Boost Serum</h3>
+                <p>Give your skin a radiant finish.</p>
+                <h4>₹699</h4>
+                <button class="product-btn">Add to Bag</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=700" alt="Skincare moisturizer">
+                <h3>Daily Moisturizer</h3>
+                <p>Keep your skin soft and hydrated.</p>
+                <h4>₹599</h4>
+                <button class="product-btn">Add to Bag</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=900" alt="AURORA skincare collection">
+        </div>
+
+        <div class="about-content">
+            <p class="tagline">OUR PHILOSOPHY</p>
+
+            <h2>Beauty Begins With <span>Self-Care.</span></h2>
+
+            <p>
+                At AURORA, we believe skincare should feel simple,
+                thoughtful and enjoyable. Our brand celebrates
+                everyday self-care and the confidence that comes
+                with taking care of yourself.
+            </p>
+
+            <a href="#products" class="primary-btn">Discover More →</a>
+        </div>
+
+    </section>
+
+
+    <!-- Reviews Section -->
+    <section class="reviews section-padding" id="reviews">
+
+        <div class="section-heading">
+            <p class="tagline">KIND WORDS</p>
+            <h2>Love From Our <span>Community.</span></h2>
+        </div>
+
+        <div class="review-grid">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Beautiful packaging and a lovely shopping experience!"</p>
+                <h4>— A Happy Customer</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"I love the simple and elegant approach to skincare."</p>
+                <h4>— A Happy Customer</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"A beautiful brand with a refreshing aesthetic."</p>
+                <h4>— A Happy Customer</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter Section -->
+    <section class="newsletter section-padding">
+
+        <p class="tagline">STAY CONNECTED</p>
+
+        <h2>A Little Glow in Your Inbox.</h2>
+
+        <p>Subscribe to receive skincare updates and exclusive offers.</p>
+
+        <form id="newsletterForm">
+            <input type="email" id="emailInput" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="newsletterMessage" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">AURORA<span>.</span></a>
+
+        <p>Celebrate your natural beauty, every day.</p>
+
+        <p class="copyright">© 2026 AURORA. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
