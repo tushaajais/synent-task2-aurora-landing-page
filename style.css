@@ -597,3 +597,21 @@ input:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* Accessibility improvements */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #71836a;
+    outline-offset: 4px;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
